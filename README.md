@@ -76,6 +76,8 @@ Netflix_Customer_Analysis/
 - Creating visualizations and dashboards using Tableau.
 - Managing and documenting projects using GitHub.
 
+Note: Customer_Revenue is currently calculated as Monthly_Fee × Monthly_Sessions, which overstates revenue. A fix using Monthly_Fee only is planned
+
 ## 🚀 Conclusion
 
 This project helped me connect different Data Analytics concepts and apply them together in a single workflow.
